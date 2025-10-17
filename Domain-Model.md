@@ -1,1 +1,1 @@
-![alt](https://github.com/MESW-LES-2025/F/blob/main/wiki/domain_model.png)
+![alt](https://github.com/MESW-LES-2025/F/blob/main/docs/domain_model.png)
