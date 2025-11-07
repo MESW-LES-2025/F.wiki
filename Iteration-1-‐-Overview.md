@@ -3,7 +3,7 @@
 
 # Developed features
 ### Planned vs effectively developed 
-Everything that was planned was developed
+Everything that was planned was developed, but we also added two more features from account management that were related to login: change password and update user's info.
 
 ### Results description
 We started our development with the implementation of user registration, password change, and login. In addition, we developed the Pantry module, which allows users to view, add, and remove items. We also created the functionality to create, update, and delete tasks, completing the basic workflow for managing user activities and resources.
