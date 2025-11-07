@@ -9,7 +9,11 @@ Everything that was planned was developed, but we also added two more features f
 We started our development with the implementation of user registration, password change, and login. In addition, we developed the Pantry module, which allows users to view, add, and remove items. We also created the functionality to create, update, and delete tasks, completing the basic workflow for managing user activities and resources.
 
 ### Video
-video here
+
+https://github.com/user-attachments/assets/5d1e1a57-e1db-42b7-8288-6636bc1583fd
+
+
+
 
 # Retrospective
 ### Did well
