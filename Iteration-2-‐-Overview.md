@@ -16,8 +16,9 @@ During this sprint, the team successfully completed all planned features except 
 - **Groups:** Users can receive an invite, create a household group, and invite other users to their group.
 - **Account Management:** Users can update their profile picture and change their password.
 - **CICD / Deployment:** Deployed backend and frontend to the staging server, and implemented centralized image storage and management solution.
+
 ### Unexpected Features
-- Account Management: Users can change password, update user info) that were not part of the original sprint plan.
+- Account Management: Users can change password, update user info; these were not part of the original sprint plan.
 
 ### Notes
 - The pending notification feature is close to being finished and will be prioritized for the next sprint.
@@ -27,14 +28,21 @@ During this sprint, the team successfully completed all planned features except 
 
 
 
-
 # 3. Retrospective
 
-| Category           | Items |
-|-------------------|-------|
-| **Did Well ✅**       | - |
-| **Do Differently ⚡** | - |
-| **Puzzles ❓**        | - |
+### Did Well
+* Resolved all compatibility issues with Docker, ensuring smooth local and CI/CD environments.  
+* Aligned chosen sprint issues better with project priorities.  
+* Added automated checks in GitHub workflows to prevent deploy failures and improve pipeline reliability.  
+* Successfully delivered nearly all planned features within the sprint timeframe, leaving little to no work left to do in the remaining issue.  
+
+### Do Differently
+* Implement Acceptance Tests incrementally during feature development rather than at the end of the sprint, to reduce confusion and catch issues earlier.  
+
+
+### Puzzles
+* How should we schedule notifications for expired items? Should we use a background job queue, cron-like scheduler, or another approach?  
+* What email service and strategy will we use for critical features such as password recovery, user invitations, and other transactional emails?
 
 
 # 4. Unit/Acceptance Tests Coverage
