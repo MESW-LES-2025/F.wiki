@@ -26,6 +26,20 @@ During this sprint, the team successfully completed all planned features except 
 ### Video
 
 
+
+This sprint’s demo video showcases the most significant new features, presented in the following order:
+
+1. **Profile Picture update** — Centralized storage implemented and API updated.
+2. **Drag-and-drop task status updates** — moving tasks between *To Do*, *Doing*, and *Done*.
+3. **Task history view** — archiving and accessing the list of completed or archived tasks.
+4. **Household context switching** — navigating between different houses via the Header and confirming correct data updates.
+5. **Expenses module** — full CRUD functionality and the corresponding UI.
+6. **Profile updates** — modifying expense-related user information on his profile.
+7. **Household invitations** — inviting users to a house and accepting group invitations.
+8. **User-task integration** — demonstrating that newly invited users can be assigned to tasks, revisiting the task CRUD to confirm everything works with the updated membership.
+9. **Task filters** — Filtering tasks by timestamps, assignees and status
+
+
 https://github.com/user-attachments/assets/1f2ca350-f805-467b-98fb-67d34c9f5d0c
 
 
