@@ -46,10 +46,99 @@ During this sprint, the team successfully completed all planned features except 
 
 
 # 4. Unit/Acceptance Tests Coverage
+### Unit Tests
 
-Unit Tests:
+Test Suites: 17 passed, 17 total<br>
+Tests:       195 passed, 195 total<br>
+Snapshots:   0 total<br>
+Time:        4.105 s
 
-Acceptance Tests:
+| File                          | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s                   |
+|------------------------------|---------|----------|---------|---------|--------------------------------------|
+| **All files**                | 🟩 75.85 | 🟨 64.52 | 🟩 77.63 | 🟩 77.24 |                                      |
+| src                          | 🟥 30.95 | 🟥 30 | 🟩 75 | 🟥 25 |                                      |
+| ├─ app.controller.ts         | 🟩 100 | 🟩 75 | 🟩 100 | 🟩 100 | 6                                    |
+| ├─ app.module.ts             | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-30                                 |
+| ├─ app.service.ts            | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ main.ts                   | 🟥 0 | 🟥 0 | 🟥 0 | 🟥 0 | 1-47                                 |
+| src/auth                     | 🟩 78.33 | 🟩 73.52 | 🟩 78.94 | 🟩 80.35 |                                      |
+| ├─ auth.controller.ts        | 🟩 96 | 🟨 68.75 | 🟩 85.71 | 🟩 95.65 | 79                                   |
+| ├─ auth.module.ts            | 🟥 0 | 🟥 0 | 🟩 100 | 🟥 0 | 1-23                                 |
+| ├─ auth.service.ts           | 🟩 100 | 🟩 93.33 | 🟩 100 | 🟩 100 | 22                                   |
+| └─ users.controller.ts       | 🟥 0 | 🟥 0 | 🟥 0 | 🟥 0 | 1-68                                 |
+| src/auth/dto                 | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| ├─ change-password.dto.ts    | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| ├─ login.dto.ts              | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| ├─ refresh-token.dto.ts      | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ register.dto.ts           | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| src/auth/guards              | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ jwt-auth.guard.ts         | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| src/auth/strategies          | 🟥 0 | 🟥 0 | 🟥 0 | 🟥 0 |                                      |
+| └─ jwt.strategy.ts           | 🟥 0 | 🟥 0 | 🟥 0 | 🟥 0 | 1-25                                 |
+| src/expense                  | 🟩 79.56 | 🟨 70.27 | 🟩 94.11 | 🟩 80 |                                      |
+| ├─ expense.controller.ts     | 🟩 100 | 🟩 76.47 | 🟩 100 | 🟩 100 | 31-56,71-92                           |
+| ├─ expense.module.ts         | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-12                                 |
+| └─ expense.service.ts        | 🟩 81.25 | 🟨 65 | 🟩 90.9 | 🟩 80 | 217-224,232-237,243-255,266           |
+| src/expense/dto              | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| ├─ create-expense.dto.ts     | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ update-expense.dto.ts     | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| src/house                    | 🟩 87.5 | 🟨 74.19 | 🟩 100 | 🟩 89.79 |                                      |
+| ├─ house.controller.ts       | 🟩 100 | 🟨 62.5 | 🟩 100 | 🟩 100 | 18-44                                |
+| ├─ house.module.ts           | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-11                                 |
+| └─ house.service.ts          | 🟩 100 | 🟩 86.66 | 🟩 100 | 🟩 100 | 15                                   |
+| src/house/dto                | 🟥 50 | 🟩 100 | 🟩 100 | 🟥 50 |                                      |
+| ├─ create-house.dto.ts       | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ update-house.dto.ts       | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-4                                  |
+| src/notifications            | 🟩 80 | 🟨 64.81 | 🟩 100 | 🟩 84.61 |                                      |
+| ├─ notifications.controller.ts | 🟩 100 | 🟨 60.71 | 🟩 100 | 🟩 100 | 21-68                                |
+| ├─ notifications.module.ts   | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-10                                 |
+| └─ notifications.service.ts  | 🟩 81.81 | 🟨 69.23 | 🟩 100 | 🟩 86.2 | 49-51,106                             |
+| src/notifications/dto        | 🟨 70.83 | 🟥 44.44 | 🟥 0 | 🟨 73.91 |                                      |
+| ├─ create-notification.dto.ts| 🟨 73.33 | 🟥 40 | 🟥 0 | 🟨 78.57 | 46-49                                |
+| ├─ find-all-by-user.dto.ts   | 🟩 100 | 🟨 50 | 🟩 100 | 🟩 100 | 10-14                                |
+| └─ update-notification.dto.ts| 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-4                                  |
+| src/pantry                   | 🟩 77.33 | 🟨 65 | 🟩 100 | 🟩 77.94 |                                      |
+| ├─ pantry.controller.ts      | 🟩 100 | 🟨 66.66 | 🟩 100 | 🟩 100 | 18-40                                |
+| ├─ pantry.module.ts          | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-10                                 |
+| └─ pantry.service.ts         | 🟩 79.24 | 🟨 64.28 | 🟩 100 | 🟨 78 | ...7,116-132,145,180,193-199          |
+| src/pantry-item              | 🟩 89.87 | 🟨 67.74 | 🟩 100 | 🟩 91.54 |                                      |
+| ├─ pantry-item.controller.ts | 🟩 100 | 🟨 60.71 | 🟩 100 | 🟩 100 | 22-68                                |
+| ├─ pantry-item.module.ts     | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-9                                  |
+| └─ pantry-item.service.ts    | 🟩 95.83 | 🟨 73.52 | 🟩 100 | 🟩 95.45 | 60,94                                |
+| src/pantry-item/dto          | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| ├─ create-pantry-item.dto.ts | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ update-pantry-item.dto.ts | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| src/pantry/dto               | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ update-pantry.dto.ts      | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| src/prisma                   | 🟨 38.46 | 🟩 100 | 🟥 0 | 🟥 33.33 |                                      |
+| ├─ prisma.module.ts          | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-10                                 |
+| └─ prisma.service.ts         | 🟨 62.5 | 🟩 100 | 🟥 0 | 🟨 50 | 10-18                                |
+| src/shared                   | 🟩 83.33 | 🟩 100 | 🟥 0 | 🟩 83.33 |                                      |
+| ├─ function-verify-string.ts | 🟥 50 | 🟩 100 | 🟥 0 | 🟥 50 | 2                                    |
+| ├─ notification-constants.ts | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ pantry-constants.ts       | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| src/shared/image             | 🟨 38.46 | 🟩 100 | 🟥 0 | 🟥 33.33 |                                      |
+| ├─ image.module.ts           | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-8                                  |
+| └─ image.service.ts          | 🟨 62.5 | 🟩 100 | 🟥 0 | 🟨 50 | 11-27                                |
+| src/shared/image/providers   | 🟥 12.5 | 🟥 0 | 🟥 0 | 🟥 12.5 |                                      |
+| └─ cloudinary.provider.ts    | 🟥 12.5 | 🟥 0 | 🟥 0 | 🟥 12.5 | 9-57                                 |
+| src/tasks                    | 🟨 63.11 | 🟥 52.87 | 🟨 56 | 🟨 64.03 |                                      |
+| ├─ tasks.controller.ts       | 🟩 89.28 | 🟩 78.94 | 🟩 75 | 🟩 88.46 | 83,130,142                            |
+| ├─ tasks.module.ts           | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-12                                 |
+| └─ tasks.service.ts          | 🟨 59.77 | 🟥 45.58 | 🟥 47.05 | 🟨 60.24 | ...7,178-285,327,337,461-513          |
+| src/tasks/dto                | 🟩 100 | 🟨 83.33 | 🟩 100 | 🟩 100 |                                      |
+| ├─ create-task.dto.ts        | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ update-task.dto.ts        | 🟩 100 | 🟨 75 | 🟩 100 | 🟩 100 | 51                                   |
+| src/user                     | 🟩 91.26 | 🟩 75.23 | 🟩 92.85 | 🟩 92.78 |                                      |
+| ├─ user.controller.ts        | 🟩 96 | 🟥 57.77 | 🟩 85.71 | 🟩 95.65 | 66                                   |
+| ├─ user.module.ts            | 🟥 0 | 🟩 100 | 🟩 100 | 🟥 0 | 1-12                                 |
+| └─ user.service.ts           | 🟩 100 | 🟩 88.33 | 🟩 100 | 🟩 100 | 18-19,58-60,194                      |
+| src/user/dto                 | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| ├─ invite-to-house.dto.ts    | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| ├─ join-house.dto.ts         | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+| └─ update-user.dto.ts        | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |                                      |
+
+### Acceptance Tests
 
 <table>
   <tr>
