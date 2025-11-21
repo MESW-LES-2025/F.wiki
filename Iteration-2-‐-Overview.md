@@ -1,3 +1,38 @@
-# Plan
+# 1. Plan
+
 <img width="271" height="572" alt="Captura de Tela 2025-11-07 às 15 26 19" src="https://github.com/user-attachments/assets/a69b6745-fabc-4ab4-beeb-15f53f03afba" />
-<img width="271" height="572" alt="Captura de Tela 2025-11-07 às 15 26 40" src="https://github.com/user-attachments/assets/209199f2-9c1c-485e-b054-fff60cc63988" />
+<img width="271" height="572" alt="Captura de Tela 2025-11-07 às 15 26 40" src="https://github.com/user-attachments/assets/209199f2-9c1c-485e-b054-fff60cc63988" />  
+  
+# 2. Developed features
+
+## Results Description
+
+During this sprint, the team successfully completed all planned features except for the notification for expiring items, which remains in progress and close to completion. We were also able to implement additional account management features related to user login, including changing passwords and updating user information.
+
+### New Features (Planned)
+- **House:** Users can quickly switch between Houses in a dropdown located in the header of house-related tabs 
+- **Money Management:** Users can record expenses for a House with details such as amount, payer, description, and category. They can also view a list of all expenses and split their expenses between multiple members of the group.
+- **Scrum / Tasks:** Fixed the relation between Tasks and Houses, linking each task to it's correct house. Users can now view a list of completed tasks and view tasks organized by status.
+- **Groups:** Users can receive an invite, create a household group, and invite other users to their group.
+- **Account Management:** Users can update their profile picture and change their password.
+- **CICD / Deployment:** Deployed backend and frontend to the staging server, and implemented centralized image storage and management solution.
+### Unexpected Features
+- Account Management: Users can change password, update user info) that were not part of the original sprint plan.
+
+### Notes
+- The pending notification feature is close to being finished and will be prioritized for the next sprint.
+
+### Video
+
+
+
+
+
+# 3. Retrospective
+
+| Category           | Items |
+|-------------------|-------|
+| **Did Well ✅**       | - |
+| **Do Differently ⚡** | - |
+| **Puzzles ❓**        | - |
+
