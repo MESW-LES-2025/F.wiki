@@ -26,9 +26,17 @@ During this sprint, the team successfully completed all planned features except 
 ### Video
 
 
+# 3. Project Overview
+This is how the project looked at the end of our sprint
+<img width="1465" height="702" alt="Captura de Tela 2025-11-21 às 16 15 47" src="https://github.com/user-attachments/assets/288babac-1231-4d5d-8bae-db10d26e2534" />
+<img width="262" height="610" alt="Captura de Tela 2025-11-21 às 16 16 17" src="https://github.com/user-attachments/assets/799de080-39fb-41a5-9dcb-05eab0ef93a6" />
+<img width="262" height="610" alt="Captura de Tela 2025-11-21 às 16 16 28" src="https://github.com/user-attachments/assets/1e0fe379-1322-4ba6-b0e5-8e5b51376e77" />
+<img width="262" height="610" alt="Captura de Tela 2025-11-21 às 16 16 43" src="https://github.com/user-attachments/assets/d891aa39-22e6-4d26-a48f-8c295189bce7" />
+<img width="262" height="610" alt="Captura de Tela 2025-11-21 às 16 16 53" src="https://github.com/user-attachments/assets/11cf3c16-35b0-4285-96d7-e40888263c93" />
 
 
-# 3. Retrospective
+
+# 4. Retrospective
 
 ### Did Well
 * Resolved all compatibility issues with Docker, ensuring smooth local and CI/CD environments.  
@@ -45,7 +53,7 @@ During this sprint, the team successfully completed all planned features except 
 * What email service and strategy will we use for critical features such as password recovery, user invitations, and other transactional emails?
 
 
-# 4. Unit/Acceptance Tests Coverage
+# 5. Unit/Acceptance Tests Coverage
 ### Unit Tests
 
 Test Suites: 17 passed, 17 total<br>
