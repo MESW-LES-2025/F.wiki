@@ -26,6 +26,11 @@ During this sprint, the team successfully completed all planned features except 
 ### Video
 
 
+https://github.com/user-attachments/assets/1f2ca350-f805-467b-98fb-67d34c9f5d0c
+
+
+
+
 # 3. Project Overview
 This is how the project looked at the end of our sprint
 <img width="1465" height="702" alt="Captura de Tela 2025-11-21 às 16 15 47" src="https://github.com/user-attachments/assets/288babac-1231-4d5d-8bae-db10d26e2534" />
