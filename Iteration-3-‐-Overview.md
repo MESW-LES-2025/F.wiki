@@ -11,7 +11,7 @@
 During this sprint, the team successfully completed all planned features, focusing on account management, money management, groups, stock management, and task notifications. Notably, features related to user notifications and group interactions were finalized, improving overall user experience and system functionality.
 
 ### New Features (Planned)
-- **Dashboard: Users now have access to an overview of the entire House as soon as they log-in.
+- **Dashboard**: Users now have access to an overview of the entire House as soon as they log-in.
 - **Account Management:** Users can adjust settings and login with Google. Password reset functionality is also available.
 - **Money Management:** Users can view a summary of total and individual expenses, see how much each person owes or is owed, and automatically split expenses among chosen members.
 - **Groups:** Users can control access to group information and view other users in a household. Additionally, admins were created with the ability to remove users from a house and promote them to admins.
