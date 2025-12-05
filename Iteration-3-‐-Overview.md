@@ -11,8 +11,9 @@
 During this sprint, the team successfully completed all planned features, focusing on account management, money management, groups, stock management, and task notifications. Notably, features related to user notifications and group interactions were finalized, improving overall user experience and system functionality.
 
 ### New Features (Planned)
+- **Dashboard: Users now have access to an overview of the entire House as soon as they log-in.
 - **Account Management:** Users can adjust settings and login with Google. Password reset functionality is also available.
-- **Money Management:** Users can view a summary of total and individual expenses, see how much each person owes or is owed, and automatically split expenses among all members.
+- **Money Management:** Users can view a summary of total and individual expenses, see how much each person owes or is owed, and automatically split expenses among chosen members.
 - **Groups:** Users can control access to group information and view other users in a household. Additionally, admins were created with the ability to remove users from a house and promote them to admins.
 - **Stock Management:** Users receive notifications for expiring items, ensuring better inventory tracking.
 - **Scrum / Tasks:** Users can assign tasks to a specific user, receive notifications when tasks are completed, and categorize tasks by estimated size.
@@ -20,7 +21,7 @@ During this sprint, the team successfully completed all planned features, focusi
 
 ### Unexpected Features
 - **Account Management:** Users can visualize the terms and conditions.
-- **Group Chat:** Users can reply, delete and even edit messages in real time within a group.
+- **Group Chat:** Users can reply, delete and even edit messages in real time within a group, not just send messages.
 - **Groups:** Admins can also edit the house name and delete their house.
 
 
@@ -29,14 +30,19 @@ During this sprint, the team successfully completed all planned features, focusi
 
 ### Video
 
+
+https://github.com/user-attachments/assets/2850339a-2c68-4c79-b610-1bc0ef1a96cc
+
+
+
 This sprint’s demo video showcases the most significant new features, presented in the following order:
 
-1. **Account Management updates** — Adjusting settings, updating Terms and Conditions, and managing login methods.
-2. **Expense overview and management** — Viewing total and individual expenses, splitting expenses among members, and tracking owed amounts.
-3. **Group controls** — Managing access to household information, viewing users in a group, and leaving a household.
-4. **Stock notifications** — Receiving alerts for items nearing expiration.
-5. **Scrum enhancements** — Assigning tasks to specific users, receiving task completion notifications, and categorizing tasks by estimated size.
-6. **Group Chat** — Sending and receiving messages in real time within a household group.
+1. **Dashboard UI enhancement** - Overviewing the current state of the household's Taskboard, Pantry and Expenses
+2. **Expense overview and management** - Viewing total and individual expenses, splitting expenses among members, and tracking owed amounts.
+3. **Group controls** - Managing access to household information, viewing users in a group, and leaving a household.
+4. **Stock notifications** - Receiving alerts for items nearing expiration.
+5. **Scrum enhancements** - Assigning tasks to specific users, receiving task completion notifications, and categorizing tasks by estimated size.
+6. **Group Chat** - Sending and receiving messages in real time within a household group.
 
 
 # 3. Project Overview
@@ -63,8 +69,8 @@ This is how the project looked at the end of our sprint
 ## 🔄 What We Should Do Differently
 
 * Improve **branching discipline** - ensure each branch addresses **only one problem** or feature.
-* Aim to **finish tasks earlier** to avoid coding during the retrospective day.
-* **Estimate tasks** more rigorously to improve sprint planning accuracy.
+* Aim to **finish tasks earlier** to avoid coding during the retrospective day and "rush" the process.
+* **Estimate tasks** more rigorously and more often to improve sprint planning accuracy.
 
 ---
 
