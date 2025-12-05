@@ -206,3 +206,9 @@ src/user/dto | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |  
   </tr>
 </table>
 
+<p><strong>Test Summary:</strong></p>
+<ul>
+<li><strong>Tests:</strong> 50 passed, 50 total</li>
+<li><strong>Time:</strong> 2.3m </li>
+</ul>
+
