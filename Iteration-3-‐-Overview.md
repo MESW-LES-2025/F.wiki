@@ -11,15 +11,18 @@
 During this sprint, the team successfully completed all planned features, focusing on account management, money management, groups, stock management, and task notifications. Notably, features related to user notifications and group interactions were finalized, improving overall user experience and system functionality.
 
 ### New Features (Planned)
-- **Account Management:** Users can adjust settings, login with Google, and view or update Terms and Conditions. Password reset functionality is also available.
+- **Account Management:** Users can adjust settings and login with Google. Password reset functionality is also available.
 - **Money Management:** Users can view a summary of total and individual expenses, see how much each person owes or is owed, and automatically split expenses among all members.
-- **Groups:** Users can control access to group information, view other users in a household, and leave a household group.
+- **Groups:** Users can control access to group information and view other users in a household. Additionally, admins were created with the ability to remove users from a house and promote them to admins.
 - **Stock Management:** Users receive notifications for expiring items, ensuring better inventory tracking.
 - **Scrum / Tasks:** Users can assign tasks to a specific user, receive notifications when tasks are completed, and categorize tasks by estimated size.
 - **Group Chat:** Users can send and receive messages in real time within a group.
 
 ### Unexpected Features
-- unexpected features were added this sprint; *ADD THEM HERE*
+- **Account Management:** Users can visualize the terms and conditions.
+- **Group Chat:** Users can reply, delete and even edit messages in real time within a group.
+- **Groups:** Admins can also edit the house name and delete their house.
+
 
 ### Notes
 - All planned tasks for this sprint were completed successfully, improving user management, task tracking, and household/group collaboration.
