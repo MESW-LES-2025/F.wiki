@@ -189,10 +189,20 @@ src/user/dto | 🟩 100 | 🟩 100 | 🟩 100 | 🟩 100 |  
 <li><strong>Tests:</strong> 366 passed, 366 total</li>
 <li><strong>Snapshots:</strong> 0 total</li>
 <li><strong>Time:</strong> 14.446 s (estimated 22 s)</li>
+</ul>
 
 
 
 ### Acceptance Tests
 
-
+<table>
+  <tr>
+    <td><img width="923" height="882" alt="Captura de ecrã 2025-12-05 162532" src="https://github.com/user-attachments/assets/d16ace7d-7b2d-4831-a588-474fa4784360" /></td>
+    <td><img width="926" height="865" alt="Captura de ecrã 2025-12-05 162556" src="https://github.com/user-attachments/assets/0aa6b87f-e4b2-42ca-a78d-37fbb4c09586" /></td>
+  </tr>
+  <tr>
+    <td><img width="925" height="853" alt="Captura de ecrã 2025-12-05 162613" src="https://github.com/user-attachments/assets/0f40a717-6bbd-4523-b970-124d9f705df6" /></td>
+    <td><img width="923" height="573" alt="Captura de ecrã 2025-12-05 162625" src="https://github.com/user-attachments/assets/33379679-43d3-4552-9bc9-41c2d2b80170" /></td>
+  </tr>
+</table>
 
