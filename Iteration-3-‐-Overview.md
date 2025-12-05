@@ -39,6 +39,9 @@ This sprint’s demo video showcases the most significant new features, presente
 # 3. Project Overview
 This is how the project looked at the end of our sprint
 
+<img width="920" height="677" alt="Captura de ecrã 2025-12-05 184101" src="https://github.com/user-attachments/assets/ead82387-924a-493a-b5e2-d4da53ba2502" />
+
+<img width="920" height="621" alt="Captura de ecrã 2025-12-05 184121" src="https://github.com/user-attachments/assets/d5313a51-383b-4e5d-8c54-2a7ab59bff35" />
 
 
 # 4. Sprint Retrospective
