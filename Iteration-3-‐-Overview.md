@@ -3,27 +3,37 @@
 <img width="270" height="606" alt="Captura de Tela 2025-11-21 às 16 35 03" src="https://github.com/user-attachments/assets/852d0918-52a9-43f5-9a04-53d6ea178cee" />
 <img width="270" height="606" alt="Captura de Tela 2025-11-21 às 16 35 10" src="https://github.com/user-attachments/assets/4cd82222-4e29-4657-a998-325ea96130a1" />
 
+
 # 2. Developed features
 
 ## Results Description
 
-During this sprint, the team successfully completed all planned features except for the adjustment of settings, which remains in progress. We were also able to implement additional house features related to update and deletion.
+During this sprint, the team successfully completed all planned features, focusing on account management, money management, groups, stock management, and task notifications. Notably, features related to user notifications and group interactions were finalized, improving overall user experience and system functionality.
 
 ### New Features (Planned)
-- 
+- **Account Management:** Users can adjust settings, login with Google, and view or update Terms and Conditions. Password reset functionality is also available.
+- **Money Management:** Users can view a summary of total and individual expenses, see how much each person owes or is owed, and automatically split expenses among all members.
+- **Groups:** Users can control access to group information, view other users in a household, and leave a household group.
+- **Stock Management:** Users receive notifications for expiring items, ensuring better inventory tracking.
+- **Scrum / Tasks:** Users can assign tasks to a specific user, receive notifications when tasks are completed, and categorize tasks by estimated size.
+- **Group Chat:** Users can send and receive messages in real time within a group.
 
 ### Unexpected Features
-- House: Users can edit and delete a house; these features were not part of the original sprint plan.
+- No unexpected features were added this sprint; all completed features were part of the planned backlog.
 
 ### Notes
-- The adjust settings feature has already been started and will be prioritized for the next sprint.
+- All planned tasks for this sprint were completed successfully, improving user management, task tracking, and household/group collaboration.
 
 ### Video
 
-
 This sprint’s demo video showcases the most significant new features, presented in the following order:
 
-1. 
+1. **Account Management updates** — Adjusting settings, updating Terms and Conditions, and managing login methods.
+2. **Expense overview and management** — Viewing total and individual expenses, splitting expenses among members, and tracking owed amounts.
+3. **Group controls** — Managing access to household information, viewing users in a group, and leaving a household.
+4. **Stock notifications** — Receiving alerts for items nearing expiration.
+5. **Scrum enhancements** — Assigning tasks to specific users, receiving task completion notifications, and categorizing tasks by estimated size.
+6. **Group Chat** — Sending and receiving messages in real time within a household group.
 
 
 # 3. Project Overview
@@ -36,7 +46,7 @@ This is how the project looked at the end of our sprint
 *  
 
 ### Do Differently
-* 
+* Estimate Tasks
 
 
 ### Puzzles
