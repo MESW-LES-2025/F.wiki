@@ -1,14 +1,15 @@
-## Product Vision
-Concordia seeks to redefine the experience of co-living.  Rather than just a task manager, it aims to become a way to live together in fairness, awareness, and ease.  Because when home feels balanced, everything else falls into place.
+# 🌿 PRODUCT VISION BOARD - Concordia
+## *"Turning shared homes into smooth, balanced, well-run spaces."*
 
-### Product Vision Board – Concordia
+| **👁️ VISION**  | Concordia transforms shared living into a harmonious, transparent, and fair experience.<br>By unifying tasks, expenses, and household essentials in one intuitive platform, we help every home operate smoothly, so people can focus on living, *not managing*. |
+|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
-| **Aspect**        | **Details** |
-|------------------|-------------|
-| **Target Group** | - Households, roommates, and co-living communities<br>- Individuals who share expenses, tasks, and resources in a household<br>- People looking for simple, transparent, and fair systems for managing shared living |
-| **Needs**        | - Distribute household tasks fairly and track progress easily<br>- Manage shared expenses transparently and avoid conflicts<br>- Keep track of household inventory and groceries efficiently<br>- Receive timely reminders and notifications for tasks, expenses, and stock alerts<br>- Ensure everyone in the household stays informed and accountable |
-| **Product**      | - A co-living platform combining task management, money tracking, and pantry organization<br>- Task board with Kanban/Scrum workflow, notifications, and history of completed tasks<br>- Shared expense tracking with automatic division and balance summary<br>- Inventory management with fast add/remove items, low stock alerts, and automated shopping lists<br>- User authentication and group management for secure and private collaboration |
-| **Business Goals** | - Achieve high adoption among households and co-living communities<br>- Minimize churn by providing tools that reduce household conflicts and simplify daily routines<br>- Position Concordia as the leading platform for balanced, fair, and aware co-living<br>- Collect actionable insights for potential expansion of household management services and premium features |
+---
+
+| **👥 TARGET GROUP** | **❤️ NEEDS** | **📦 PRODUCT** | **💰 BUSINESS GOALS** |
+|---------------------|--------------|----------------|------------------------|
+| **Primary users:**<br>• Shared apartments & student houses<br>• Roommates and couples<br>• Co-living communities<br><br>**Secondary:**<br>• Property managers<br>• Housing co-ops & intentional communities<br><br>**Market context:**<br>People currently juggle fragmented tools (Splitwise, WhatsApp, Notion, sheets). Concordia replaces this chaos with *one unified home*. | • Fair and transparent chore distribution<br>• Automated, conflict-free expense sharing<br>• Clear household inventory & low-stock alerts<br>• Reliable reminders for everyone<br>• A shared “single source of truth” for the household<br><br>**Core frustration:**<br>Responsibilities feel uneven, money gets messy, and communication spreads across too many tools. | Concordia is an *integrated co-living platform* designed to remove daily friction.<br><br>**Key features:**<br>1. Smart, fair task assignment<br>2. Shared expense tracking & auto balances<br>3. Pantry & inventory manager<br>4. Household notifications & activity feed<br>5. Secure groups, roles, and collaborative settings<br><br>**Differentiation:**<br>Other apps fix *one* problem. Concordia elegantly connects **tasks + money + inventory + communication** into a unified experience. | • Become the standard platform for co-living coordination<br>• Boost activation and long-term retention<br>• Reduce household tension through fairness & clarity<br>• Partner with universities, co-living hubs, property managers<br>• Unlock premium automation (AI lists, chore rotation, predictive stock)<br><br>**Success metrics:**<br>• Monthly active households<br>• Task fairness index & completion rate<br>• Expense settlements per month<br>• Pantry interactions & low-stock events<br>• Conflict-reduction indicators<br>• Retention & premium upgrade rate |
+
 
 ## Epics
 ### Scrum ([US #2](https://github.com/MESW-LES-2025/F/issues/2))
