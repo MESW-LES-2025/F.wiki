@@ -19,7 +19,7 @@ During this sprint, the team successfully completed all planned features, focusi
 - **Group Chat:** Users can send and receive messages in real time within a group.
 
 ### Unexpected Features
-- No unexpected features were added this sprint; all completed features were part of the planned backlog.
+- unexpected features were added this sprint; *ADD THEM HERE*
 
 ### Notes
 - All planned tasks for this sprint were completed successfully, improving user management, task tracking, and household/group collaboration.
@@ -40,17 +40,34 @@ This sprint’s demo video showcases the most significant new features, presente
 This is how the project looked at the end of our sprint
 
 
-# 4. Retrospective
 
-### Did Well
-*  
+# 4. Sprint Retrospective
 
-### Do Differently
-* Estimate Tasks
+## ✅ What Went Well
 
+* Successfully delivered **all planned work**, plus several **additional improvements**.
+* Added **more acceptance tests**, increasing overall reliability.
+* Integrated **acceptance tests into the CI/CD pipeline**, ensuring automated validation.
+* Achieved **higher unit test coverage**, improving confidence in the codebase.
+* Improved **development server configuration**, making it easier for the teacher to review the project.
+* CI/CD pipeline continues to run **smoothly and consistently**.
 
-### Puzzles
-* 
+---
+
+## 🔄 What We Should Do Differently
+
+* Improve **branching discipline** - ensure each branch addresses **only one problem** or feature.
+* Aim to **finish tasks earlier** to avoid coding during the retrospective day.
+* **Estimate tasks** more rigorously to improve sprint planning accuracy.
+
+---
+
+## ❓ Open Questions / Puzzles
+
+* How should we handle the **Get Started page**?
+* Best approach for **barcode scanning** on the Pantry page?
+* How to implement **multilanguage support (i18n)** effectively?
+* Should we introduce **currency conversion**, and how would it work within the app?
 
 
 # 5. Unit/Acceptance Tests Coverage
