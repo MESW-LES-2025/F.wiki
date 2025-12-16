@@ -10,6 +10,69 @@
 |---------------------|--------------|----------------|------------------------|
 | **Primary users:**<br>• Shared apartments & student houses<br>• Roommates and couples<br>• Co-living communities<br><br>**Secondary:**<br>• Property managers<br>• Housing co-ops & intentional communities<br><br>**Market context:**<br>People currently juggle fragmented tools (Splitwise, WhatsApp, Notion, sheets). Concordia replaces this chaos with *one unified home*. | • Fair and transparent chore distribution<br>• Automated, conflict-free expense sharing<br>• Clear household inventory & low-stock alerts<br>• Reliable reminders for everyone<br>• A shared “single source of truth” for the household<br><br>**Core frustration:**<br>Responsibilities feel uneven, money gets messy, and communication spreads across too many tools. | Concordia is an *integrated co-living platform* designed to remove daily friction.<br><br>**Key features:**<br>1. Smart, fair task assignment<br>2. Shared expense tracking & auto balances<br>3. Pantry & inventory manager<br>4. Household notifications & activity feed<br>5. Secure groups, roles, and collaborative settings<br><br>**Differentiation:**<br>Other apps fix *one* problem. Concordia elegantly connects **tasks + money + inventory + communication** into a unified experience. | • Become the standard platform for co-living coordination<br>• Boost activation and long-term retention<br>• Reduce household tension through fairness & clarity<br>• Partner with universities, co-living hubs, property managers<br><br>**Success metrics:**<br>• Monthly active households<br>• Task fairness index & completion rate<br>• Expense settlements per month<br>• Pantry interactions & low-stock events<br>• Conflict-reduction indicators |
 
+---
+
+## 🎯 Expanded Vision
+
+Concordia aims to redefine shared living by transforming everyday coordination into a fair, transparent, and low-friction experience.  
+Rather than treating tasks, expenses, and inventory as separate problems, Concordia approaches co-living as a **system**, where balance, awareness, and accountability directly influence household harmony.
+
+By reducing ambiguity and making contributions visible, Concordia helps households move from reactive conflict management to proactive, calm collaboration.
+
+---
+
+## 👥 User Roles & Responsibilities
+
+Concordia supports multiple roles within a household to reflect real-world dynamics:
+
+- **Household Admin**
+  - Creates and manages the household group
+  - Promote/Remove members
+
+- **Members**
+  - Complete tasks and log progress
+  - Track shared expenses and settle balances
+  - Update pantry items and shopping lists
+  - Receive reminders and notifications
+
+This role-based structure ensures flexibility, scalability, and clear accountability.
+
+---
+
+## 💡 How Concordia Solves the Problem
+
+Shared living often fails due to three core issues:
+1. **Invisible effort:** contributions go unnoticed.
+2. **Unclear ownership:** tasks and expenses feel unfair.
+3. **Fragmented tools:** information is spread across apps and chats.
+
+Concordia addresses these issues through:
+- **Visibility:** all tasks, expenses, and resources are centralized.
+- **Fairness:** task history and automated splits prevent imbalance.
+- **Clarity:** everyone shares the same real-time household state.
+
+The result is reduced tension, improved trust, and higher household satisfaction.
+
+---
+
+## 🚀 Scalability & Future Growth
+
+While Concordia is designed for households, its model naturally scales to:
+- Student residences and dormitories
+- Co-living operators and housing cooperatives
+- Managed shared housing and short-term rentals
+
+Long-term, Concordia can evolve into a **predictive household assistant**, using usage patterns to:
+- Rotate chores fairly
+- Anticipate grocery needs
+- Suggest optimized routines
+- Automate recurring household workflows
+
+This positions Concordia not just as a tool, but as a long-term platform for modern shared living.
+
+---
+
+
 
 ## Epics
 ### Scrum ([US #2](https://github.com/MESW-LES-2025/F/issues/2))
