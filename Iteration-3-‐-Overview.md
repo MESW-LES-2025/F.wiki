@@ -1,11 +1,20 @@
 # 1. Plan
 
+This sprint focused primarily on **consolidation, quality improvements, and UX refinements**, rather than introducing large new feature sets. The sprint backlog included tasks related to testing, UI data consistency, notifications, account configuration, and Scrum process organization.
+
+The planned work covered:
+- Improvements to **group chat notifications**
+- Enhancements in **money management logic**
+- Refinement of **account management and onboarding**
+- Strengthening **unit and acceptance test coverage**
+- UI polishing and replacement of dummy data
+- Better structuring of **Scrum-related recurring tasks**
+
+Overall sprint estimation was aligned with the team’s velocity, with tasks ranging from small UI fixes to high-priority testing improvements.
+
 <img width="270" height="606" alt="Captura de Tela 2025-11-21 às 16 34 53" src="https://github.com/user-attachments/assets/43c9461c-eee3-465a-b6d7-1c41c6fac810" />
 <img width="270" height="606" alt="Captura de Tela 2025-11-21 às 16 35 03" src="https://github.com/user-attachments/assets/852d0918-52a9-43f5-9a04-53d6ea178cee" />
 <img width="270" height="606" alt="Captura de Tela 2025-11-21 às 16 35 10" src="https://github.com/user-attachments/assets/4cd82222-4e29-4657-a998-325ea96130a1" />
-
-
-# 1. Plan
 
 
 
