@@ -57,6 +57,17 @@ Several critical areas, especially testing and notifications, were strengthened,
 
 ### Video
 
+This sprint's video showcases:
+
+* Dashboard video showcasing bug fixes (removed unused buttons and filters)
+* Expenses feature with custom expense splitting
+* Pantry bug fixes (new items are now editable instead of non-functioning)
+* New notification features
+* Chat view implementation
+* Notifications page
+* Notifications page with new types of notifications
+
+
 https://github.com/user-attachments/assets/a05d8f7d-6851-4c78-b67c-0b936ca0c292
 
 ---
