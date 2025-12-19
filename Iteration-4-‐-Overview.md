@@ -120,6 +120,6 @@ Overall, the system feels **more cohesive, predictable, and production-ready** t
 ### Acceptance Tests
 ### SonarQube Coverage
 
-<img width="1728" height="878" alt="image" src="https://github.com/user-attachments/assets/43445fe0-918e-4344-892a-7b2cc7eb04bc" />
+<img width="1728" alt="image" src="https://github.com/user-attachments/assets/43445fe0-918e-4344-892a-7b2cc7eb04bc" />
 
 
