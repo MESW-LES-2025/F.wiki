@@ -3,7 +3,7 @@
 This sprint focused primarily on **consolidation, quality improvements, and UX refinements**, rather than introducing large new feature sets. The sprint backlog included tasks related to testing, UI data consistency, notifications, account configuration, and Scrum process organization.
 
 The planned work covered:
-- Improvements to **group chat notifications**
+- Improvements to **notifications**
 - Enhancements in **money management logic**
 - Refinement of **account management and onboarding**
 - Strengthening **unit and acceptance test coverage**
