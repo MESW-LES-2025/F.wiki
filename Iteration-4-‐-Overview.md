@@ -24,7 +24,7 @@ During this sprint, the team focused on **stabilizing and refining the platform*
 
 Several critical areas — especially testing and notifications — were strengthened, ensuring the application is more robust and production-ready.
 
-### New Features / Improvements (Planned)
+### New Features
 
 - **Group Chat**
   - Users are now **notified when new messages arrive**, improving real-time awareness and engagement within groups.
@@ -55,10 +55,13 @@ Several critical areas — especially testing and notifications — were strengt
 
 ---
 
-# 3. Project Overview
+### Video
 
 https://github.com/user-attachments/assets/a05d8f7d-6851-4c78-b67c-0b936ca0c292
 
+---
+
+# 3. Project Overview
 
 At the end of this sprint, the project reflects a **more polished and stable version** of the platform:
 
