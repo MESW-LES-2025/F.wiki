@@ -117,6 +117,54 @@ Overall, the system feels **more cohesive, predictable, and production-ready** t
 
 # 5. Unit/Acceptance Tests Coverage
 ### Unit Tests
+
+| File | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
+|------|---------|----------|---------|---------|------------------|
+| All files | 90.17 | 79.53 | 92 | 91.57 | |
+| src | 28.26 | 30 | 75 | 22.5 | |
+| src/app.controller.ts | 100 | 75 | 100 | 100 | 6 |
+| src/app.module.ts | 0 | 100 | 100 | 0 | 1-34 |
+| src/app.service.ts | 100 | 100 | 100 | 100 | |
+| src/main.ts | 0 | 0 | 0 | 0 | 1-51 |
+| src/auth | 93.91 | 82.78 | 96.66 | 94.64 | |
+| src/auth/auth.controller.ts | 95.91 | 66.66 | 92.85 | 95.74 | 143,178 |
+| src/auth/auth.module.ts | 0 | 0 | 100 | 0 | 1-26 |
+| src/auth/auth.service.ts | 100 | 93.68 | 100 | 100 | 44-45,257-265,372 |
+| src/auth/dto | 100 | 100 | 100 | 100 | |
+| src/auth/guards | 76.92 | 0 | 0 | 66.66 | |
+| src/auth/guards/google-auth.guard.ts | 62.5 | 0 | 0 | 50 | 7-11 |
+| src/auth/guards/jwt-auth.guard.ts | 100 | 100 | 100 | 100 | |
+| src/auth/strategies | 100 | 78.57 | 100 | 100 | |
+| src/auth/strategies/google.strategy.ts | 100 | 80 | 100 | 100 | 8-12 |
+| src/auth/strategies/jwt.strategy.ts | 100 | 75 | 100 | 100 | 8-12 |
+| src/chat | 92.62 | 82.17 | 100 | 93.75 | |
+| src/chat/chat.controller.ts | 100 | 64.28 | 100 | 100 | 27-83,99 |
+| src/chat/chat.module.ts | 0 | 100 | 100 | 0 | 1-12 |
+| src/chat/chat.service.ts | 98.88 | 94.91 | 100 | 98.8 | 195 |
+| src/chat/dto | 95 | 100 | 0 | 95 | |
+| src/expense | 97.38 | 86.14 | 100 | 98.03 | |
+| src/expense/expense.controller.ts | 100 | 77.77 | 100 | 100 | 30-105,127-142,157-178 |
+| src/expense/expense.module.ts | 0 | 100 | 100 | 0 | 1-12 |
+| src/expense/expense.service.ts | 100 | 90.17 | 100 | 100 | 12,357,407,488,502-524,672-693 |
+| src/house | 92.63 | 75.36 | 100 | 94.31 | |
+| src/house/house.controller.ts | 100 | 58.33 | 100 | 100 | 21-109 |
+| src/house/house.module.ts | 0 | 100 | 100 | 0 | 1-11 |
+| src/house/house.service.ts | 100 | 93.93 | 100 | 100 | 17 |
+| src/notifications | 91.3 | 73.33 | 100 | 93.44 | |
+| src/pantry | 93.75 | 86.48 | 100 | 95.2 | |
+| src/pantry/pantry.service.ts | 97.01 | 80 | 100 | 98.38 | 142 |
+| src/prisma | 61.53 | 100 | 100 | 66.66 | |
+| src/shared | 100 | 100 | 100 | 100 | |
+| src/shared/websockets | 41.66 | 100 | 0 | 37.5 | |
+| src/tasks | 83.88 | 79.88 | 72.13 | 86.05 | |
+| src/tasks/tasks.service.ts | 85.78 | 81.75 | 71.11 | 88.39 | 121,149-175,229,255,275,302,322,335,345,515-533,543,567-590,689 |
+| src/user | 94.16 | 78.29 | 100 | 95.41 | |
+
+Test Suites: 32 passed, 32 total
+
+Tests: 445 passed, 445 total
+
+
 ### Acceptance Tests
 ### SonarQube Coverage
 
