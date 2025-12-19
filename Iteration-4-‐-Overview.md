@@ -84,6 +84,14 @@ At the end of this sprint, the project reflects a **more polished and stable ver
 
 Overall, the system feels **more cohesive, predictable, and production-ready** than in the previous sprint.
 
+The final "DONE" column in our application is presented below. Note that the User Stories developes throughout this Iteration (4) are in the first image (1 to 11).
+
+<img width="1838" height="544" alt="Captura de ecrã 2025-12-19 163040" src="https://github.com/user-attachments/assets/f05210c7-5109-48f2-831a-45f28e5fd8fc" />
+<img width="1823" height="464" alt="Captura de ecrã 2025-12-19 163056" src="https://github.com/user-attachments/assets/a5031750-cfe8-4392-b60e-46dd6dbac537" />
+<img width="1806" height="507" alt="Captura de ecrã 2025-12-19 163104" src="https://github.com/user-attachments/assets/1c99e7b4-d597-4e6d-83b8-f92de098f22b" />
+<img width="1795" height="509" alt="Captura de ecrã 2025-12-19 163116" src="https://github.com/user-attachments/assets/1ee6e260-b0be-46ec-9b86-11fc41149c3b" />
+<img width="1817" height="510" alt="Captura de ecrã 2025-12-19 163138" src="https://github.com/user-attachments/assets/9d93e4fd-a505-4f1c-82ea-06c392e3864b" />
+
 ---
 
 # 4. Sprint Retrospective
