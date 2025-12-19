@@ -57,6 +57,9 @@ Several critical areas — especially testing and notifications — were strengt
 
 # 3. Project Overview
 
+https://github.com/user-attachments/assets/a05d8f7d-6851-4c78-b67c-0b936ca0c292
+
+
 At the end of this sprint, the project reflects a **more polished and stable version** of the platform:
 
 - UI components are now fully backed by real data.
