@@ -166,6 +166,15 @@ Tests: 445 passed, 445 total
 
 
 ### Acceptance Tests
+<img width="987" height="621" alt="Captura de Tela 2025-12-19 às 16 18 59" src="https://github.com/user-attachments/assets/c7fd031f-48d1-4f3d-935a-810e0629335d" />
+<img width="987" height="347" alt="Captura de Tela 2025-12-19 às 16 19 20" src="https://github.com/user-attachments/assets/78cb409c-1cc1-48f7-a7d6-a2626d3db717" />
+<img width="983" height="739" alt="Captura de Tela 2025-12-19 às 16 22 16" src="https://github.com/user-attachments/assets/682d3494-3589-4e20-8092-134a5b166e09" />
+<img width="983" height="759" alt="Captura de Tela 2025-12-19 às 16 20 42" src="https://github.com/user-attachments/assets/4474e2e7-c520-442f-bc5e-b7bbe642d7e7" />
+<img width="983" height="640" alt="Captura de Tela 2025-12-19 às 16 20 59" src="https://github.com/user-attachments/assets/134af270-57fb-4d9a-9e8c-a076dd8a5799" />
+<img width="983" height="478" alt="Captura de Tela 2025-12-19 às 16 19 40" src="https://github.com/user-attachments/assets/8e2c7cdc-6a1f-4048-af4c-8a623bc77a89" />
+<img width="983" height="346" alt="Captura de Tela 2025-12-19 às 16 20 00" src="https://github.com/user-attachments/assets/0d03be47-ee9c-4ccb-a870-359612757c7e" />
+
+
 ### SonarQube Coverage
 
 <img width="1728" alt="image" src="https://github.com/user-attachments/assets/43445fe0-918e-4344-892a-7b2cc7eb04bc" />
