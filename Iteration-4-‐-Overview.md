@@ -22,7 +22,7 @@ Overall sprint estimation was aligned with the team’s velocity, with tasks ran
 
 During this sprint, the team focused on **stabilizing and refining the platform**, improving reliability, user experience, and development process maturity. Rather than expanding the feature surface, the sprint emphasized **correctness, completeness, and maintainability** of existing functionality.
 
-Several critical areas — especially testing and notifications — were strengthened, ensuring the application is more robust and production-ready.
+Several critical areas, especially testing and notifications, were strengthened, ensuring the app is more robust and production-ready.
 
 ### New Features
 
