@@ -118,4 +118,8 @@ Overall, the system feels **more cohesive, predictable, and production-ready** t
 # 5. Unit/Acceptance Tests Coverage
 ### Unit Tests
 ### Acceptance Tests
+### SonarQube Coverage
+
+<img width="1728" height="878" alt="image" src="https://github.com/user-attachments/assets/43445fe0-918e-4344-892a-7b2cc7eb04bc" />
+
 
