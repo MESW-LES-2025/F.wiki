@@ -63,9 +63,10 @@ This sprint's video showcases:
 * Expenses feature with custom expense splitting
 * Pantry bug fixes (new items are now editable instead of non-functioning)
 * New notification features
-* Chat view implementation
+* Real-Time chat review
 * Notifications page
 * Notifications page with new types of notifications
+* Get Started Page
 
 
 https://github.com/user-attachments/assets/a05d8f7d-6851-4c78-b67c-0b936ca0c292
