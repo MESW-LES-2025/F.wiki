@@ -185,6 +185,8 @@ Tests: 445 passed, 445 total
 
 ### SonarQube Coverage
 
+See the analysis [here](https://sonarcloud.io/project/overview?id=concordia)
+
 <img width="1728" alt="image" src="https://github.com/user-attachments/assets/43445fe0-918e-4344-892a-7b2cc7eb04bc" />
 
 
