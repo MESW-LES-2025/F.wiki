@@ -22,7 +22,6 @@
 | US16 | Stock | View pantry list | [Issue #20](https://github.com/MESW-LES-2025/F/issues/20) | [Pantry Page](UI-Mockups.md#pantry-page) |
 | US17 | Stock | Increase/decrease quantity | [Issue #21](https://github.com/MESW-LES-2025/F/issues/21) | [Pantry Page](UI-Mockups.md#pantry-page) |
 | US18 | Stock | Low stock / expiry notifications | [Issue #22](https://github.com/MESW-LES-2025/F/issues/22) | [Low Stock & Expiry Alerts](UI-Mockups.md#low-stock--expiry-alerts), [Notifications](UI-Mockups.md#notifications) |
-| US19 | Stock | Auto-generate shopping list | [Issue #18](https://github.com/MESW-LES-2025/F/issues/18) | [Shopping List](UI-Mockups.md#shopping-list) |
 | US20 | Account | Register | [Issue #25](https://github.com/MESW-LES-2025/F/issues/25) | [Register](UI-Mockups.md#register) |
 | US21 | Account | Login | [Issue #26](https://github.com/MESW-LES-2025/F/issues/26) | [Login](UI-Mockups.md#login) |
 | US22 | Account | Reset password | [Issue #27](https://github.com/MESW-LES-2025/F/issues/27) | [Reset Password](UI-Mockups.md#reset-password) |
@@ -224,16 +223,6 @@
 - Issue: [Issue #22](https://github.com/MESW-LES-2025/F/issues/22)
 - Acceptance: When an item is below threshold or near expiry, then an alert/notification is shown.
 - Mockup: [Low Stock & Expiry Alerts](UI-Mockups.md#low-stock--expiry-alerts), [Notifications](UI-Mockups.md#notifications)
-
-</details>
-
-<details>
-<summary><strong>US19 — Auto-generate shopping list</strong> (Stock · Medium)</summary>
-
-- Story: As a group member, I want the app to automatically generate a shopping list based on missing items so that we can restock easily.
-- Issue: [Issue #18](https://github.com/MESW-LES-2025/F/issues/18)
-- Acceptance: When pantry items are missing/low, then the shopping list includes them (and updates when pantry changes).
-- Mockup: [Shopping List](UI-Mockups.md#shopping-list)
 
 </details>
 
