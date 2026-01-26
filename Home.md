@@ -12,24 +12,27 @@
 
 ---
 
-## 🎯 Expanded Vision
+## 🎯 Vision
 
-Concordia aims to redefine shared living by transforming everyday coordination into a fair, transparent, and low-friction experience.  
-Rather than treating tasks, expenses, and inventory as separate problems, Concordia approaches co-living as a **system**, where balance, awareness, and accountability directly influence household harmony.
+Concordia aims to redefine shared living by transforming everyday coordination into a fair, transparent, and low-friction experience. Rather than treating tasks, expenses, and inventory as separate problems, Concordia approaches co-living as a unified system, where balance, awareness, and accountability directly influence household harmony.
 
-By reducing ambiguity and making contributions visible, Concordia helps households move from reactive conflict management to proactive, calm collaboration.
+By gamifying the "boring stuff" and making contributions visible, Concordia moves households from reactive conflict management to proactive, calm collaboration.
 
 ---
 
-## 👥 User Roles & Responsibilities
+## 🎭 Target Group & Stakeholders
 
-Concordia supports multiple roles within a household to reflect real-world dynamics:
+Primary Market:
+- *Shared Apartments/Student Housing:* High turnover, high need for structure.
+- *Co-living Communities:* Managed spaces requiring digitized rules.
 
-- **Household Admin**
+Concordia also supports multiple roles within a household to reflect real-world dynamics:
+
+- **The "Admin" (Manager)**
   - Creates and manages the household group
   - Promote/Remove members
 
-- **Members**
+- **The "Member" (Roommate/Resident)**
   - Complete tasks and log progress
   - Track shared expenses and settle balances
   - Update pantry items and shopping lists
@@ -39,12 +42,12 @@ This role-based structure ensures flexibility, scalability, and clear accountabi
 
 ---
 
-## 💡 How Concordia Solves the Problem
+## ✨ Needs
 
 Shared living often fails due to three core issues:
-1. **Invisible effort:** contributions go unnoticed.
-2. **Unclear ownership:** tasks and expenses feel unfair.
-3. **Fragmented tools:** information is spread across apps and chats.
+1. **The "Invisible effort" Problem:** Contributions (like taking out trash) often go unnoticed, leading to resentment.
+2. **Unclear ownership:** Tasks and expenses feel unfair.
+3. **Fragmented tools:** Information is lost across WhatsApp, Excel, and sticky notes.
 
 Concordia addresses these issues through:
 - **Visibility:** all tasks, expenses, and resources are centralized.
@@ -55,18 +58,23 @@ The result is reduced tension, improved trust, and higher household satisfaction
 
 ---
 
-## 🚀 Scalability & Future Growth
+## 🚀 Product
 
-While Concordia is designed for households, its model naturally scales to:
-- Student residences and dormitories
-- Co-living operators and housing cooperatives
-- Managed shared housing and short-term rentals
+Concordia is an integrated co-living operating system. Unlike Splitwise (money only) or Trello (tasks only), Concordia unifies the domain:
+- **Smart Task Engine:** Auto-assigns chores based on availability and past "fairness score."
+- **Unified Ledger:** Real-time expense tracking that settles debts automatically via integrated payment gateways.
+- **Inventory & Pantry:** Barcode scanning for low-stock alerts to prevent "who drank my milk" disputes.
+- **Household Feed:** A centralized notification stream for all house activity.
 
-Long-term, Concordia can evolve into a **predictive household assistant**, using usage patterns to:
-- Rotate chores fairly
-- Anticipate grocery needs
-- Suggest optimized routines
-- Automate recurring household workflows
+---
+
+## 💎 Business Goals
+
+- **User Acquisition:** Onboard 50,000 active households within the first 18 months of launch.
+- **Retention:** Achieve a 60% retention rate after 6 months (vs. industry average of 25% for utility apps) by embedding the app into daily routines.
+- **Engagement:** Maintain an average of 12 interactions per user per week (task logs, expense adds, pantry updates).
+- **Monetization:** Convert 5% of free users to "Concordia Premium" (automated grocery delivery & landlord features) by Year 2.
+- **Scalability:** Successfully pilot the "Dormitory Edition" with 3 major universities by Q4.
 
 This positions Concordia not just as a tool, but as a long-term platform for modern shared living.
 
