@@ -83,7 +83,7 @@ This positions Concordia not just as a tool, but as a long-term platform for mod
 
 
 ## Epics
-Quick links: [User Stories](../User-Stories) · [UI Mockups](../UI-Mockups)
+Quick links: [User Stories](User-Stories) · [UI Mockups](UI-Mockups)
 
 ### Scrum ([US #2](https://github.com/MESW-LES-2025/F/issues/2))
 **As a household member, I want to create and manage tasks within a Scrum board, so that I can stay organized and coordinate responsibilities effectively.**
